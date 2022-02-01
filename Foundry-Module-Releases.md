@@ -66,7 +66,6 @@ Post-release testing is conducted in both local and cloud Foundry.
   
 ## Local Foundry
 - [ ] Delete all the old scenes from the Scenes Directory.
-- [ ] Disable the AM 1886 Imperial Hotel module. 
 - [ ] Uninstall the AM 1886 Imperial Hotel module.
 - [ ] Delete the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder. This will test a fresh install.
 - [ ] Install the AM 1886 Imperial Hotel module using this manifest link - https://raw.githubusercontent.com/Kasandrah/antipodeanmoon/main/module.json.
