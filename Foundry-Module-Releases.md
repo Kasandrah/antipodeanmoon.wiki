@@ -5,8 +5,9 @@ The following tests must be performed prior to packaging a Foundry module for re
 
 ## Wall Controls
 Explore the map using a player login and the [Wall Controls](https://github.com/Kasandrah/antipodeanmoon/blob/main/am-1886-imperial-hotel-ph-wall-controls.zip) layout.
-- [ ] Open and close all the doors. Ensure the player token can fit through all open doors. All locked doors must remain closed and impassable and provide a door rattle sound when trying to open them.
 - [ ] Check the player token cannot traverse through bidirectional walls from either side. The player token should only be able to pass through one-way walls from the open side and not from the closed side.
+- [ ] Terrain walls must obstruct the player token's line of sight when inside the token's vision radius.
+- [ ] Open and close all the doors. Ensure the player token can fit through all open doors. All locked doors must remain closed and impassable and provide a door rattle sound when trying to open them.
 - [ ] Player tokens should not be able to pass through windows.
 
 ## Line of Sight
