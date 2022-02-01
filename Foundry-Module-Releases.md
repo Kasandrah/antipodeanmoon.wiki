@@ -46,7 +46,8 @@ Packaging a module requires the following steps.
 
 ## Outside of Foundry
 - [ ] Open the module.json file in the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel and update the version number (now 1.2).
-- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder and move it to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder.      
+- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder and move the .zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder.
+- [ ] In GitHub Desktop, commit the updated .zip file to main and push to origin  
 
 C:\Users\User\AppData\Local\FoundryVTT\Data\modules
 
