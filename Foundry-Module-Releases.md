@@ -34,7 +34,7 @@ Transition each map to darkness and check the lighting.
 
 Packaging a module requires the following steps.
 
-## Foundry
+## Local Foundry
 - [ ] Go to Compendium Packs and create a new compendium named "Imperial Hotel 1886 Scenes". This will create an imperial-hotel-1886-scenes.db file in the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 - [ ] Click on the new compendium's name and open it, drag all of the scenes to be packaged into the compendium, then close the compendium.
 
@@ -43,7 +43,7 @@ Packaging a module requires the following steps.
 - [ ] Delete the old am-1886-imperial-hotel-scenes.db file.
 - [ ] Rename the imperial-hotel-1886-scenes.db file to am-1886-imperial-hotel-scenes.db. This replaces the data for the old scenes with the data for the new scenes.
 
-## Foundry
+## Local Foundry
 - [ ] Delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 
 ## File Explorer
@@ -62,6 +62,12 @@ Packaging a module requires the following steps.
 - [ ] Save, commit, and synchronise changes to GitHub (cloud).  
 
 # Post-Release Testing
-## Foundry
+Post-release testing is conducted in both local and cloud Foundry.
+  
+## Local Foundry
 - [ ] Delete all the updated scenes from the Scenes Directory.
 - [ ] Uninstall the AM 1886 Imperial Hotel module.
+- [ ] Reinstall the Am 1886 Imperial Hotel module using this manifest link - https://raw.githubusercontent.com/Kasandrah/antipodeanmoon/main/module.json.
+- [ ] Check the Imperial Hotel 1886 Scenes compendium is listed under the Compendium Packs.
+- [ ] Import the compendium scenes into the Scenes Directory.
+- [ ] Test each of the scenes and ensure the new updates are present.
