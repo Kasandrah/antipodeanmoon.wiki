@@ -61,6 +61,7 @@ Packaging a module requires the following steps.
 - [ ] Update the module.json code.
 - [ ] Save, commit, and synchronise changes to GitHub (cloud).  
 
-C:\Users\User\AppData\Local\FoundryVTT\Data\modules
-
 # Post-Release Testing
+## Foundry
+- [ ] Delete all the updated scenes from the Scenes Directory.
+- [ ] Uninstall the AM 1886 Imperial Hotel module.
