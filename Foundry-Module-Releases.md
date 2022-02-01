@@ -5,12 +5,12 @@ The following tests must be performed prior to packaging a Foundry module for re
 
 ## Wall Controls
 Explore the map using a player login and the [Wall Controls](https://github.com/Kasandrah/antipodeanmoon/blob/main/am-1886-imperial-hotel-ph-wall-controls.zip) layout.
-- [ ] Player tokens must not be able to traverse through bidirectional walls from either side. Player tokens should only be able to pass through one-way walls from the open side and not from the closed side. Player tokens must not be able to take a diagonal step through wall corners from either direction.
-- [ ] Player tokens should not be able to occupy a square with a diagonal wall running through it.
+- [ ] Player tokens must not be able to traverse through bidirectional walls from either side. Player tokens must only be able to pass through one-way walls from the open side and not from the closed side. Player tokens must not be able to take a diagonal step through wall corners from either direction.
+- [ ] Player tokens must not be able to occupy a square with a diagonal wall running through it.
 - [ ] Terrain walls must limit light, a player token's line of sight when inside the token's vision radius, and sound.
-- [ ] Invisible walls (e.g. windows) allow light and line of sight to pass through but not player tokens.
-- [ ] Ethereal walls allow player tokens to pass through but not light or line of sight.
-- [ ] Open and close all the doors. Ensure the player token can fit through all open doors. Closed doors must block light, line of sight, and sound.
+- [ ] Invisible walls (e.g. windows) must allow light and line of sight to pass through but not player tokens.
+- [ ] Ethereal walls must allow player tokens to pass through but not light or line of sight.
+- [ ] Open and close all the doors. Player tokens must be able to fit through all open doors. Closed doors must block light, line of sight, and sound.
 - [ ] All locked doors must remain closed and impassable and provide a door rattle sound when trying to open them.
 - [ ] Secret doors must be invisible and behave like walls unless revealed by the GM.
 
@@ -19,7 +19,7 @@ Explore the map using a player login and the [Wall Controls](https://github.com/
 - [ ] When outside, line of sight must reach the vision radius, an obstruction, or the edge of the map - whichever is closest.
 
 ## Roof Tiles
-- [ ] Roof tiles vanish when a player token is moved under them and reappear when the token is moved out from under the roof tile.
+- [ ] Roof tiles must vanish when a player token is moved under them and reappear when the token is moved out from under the roof tile.
 
 Module Packaging
 
