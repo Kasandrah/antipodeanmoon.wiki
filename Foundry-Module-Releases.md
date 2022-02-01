@@ -35,10 +35,18 @@ Transition each map to darkness and check the lighting.
 Packaging a module requires the following steps.
 
 ## In Foundry
-- [ ] Go to Compendium Packs and create a new compendium named "Imperial Hotel 1886 Scenes". This will create the imperial-hotel-1886-scenes.db file in the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
+- [ ] Go to Compendium Packs and create a new compendium named "Imperial Hotel 1886 Scenes". This will create an imperial-hotel-1886-scenes.db file in the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 - [ ] Click on the new compendium's name and open it, drag all of the scenes to be packaged into the compendium, then close the compendium.
-- [ ] Outside of Foundry, copy the imperial-hotel-1886-scenes.db file into the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel\packs folder.
-- [ ] Inside of Foundry, delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder. 
+
+## Outside of Foundry
+- [ ] Copy the new imperial-hotel-1886-scenes.db file into the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel\packs folder, delete the old am-1886-imperial-hotel-scenes.db file, and rename the imperial-hotel-1886-scenes.db file to am-1886-imperial-hotel-scenes.db. This replaces the data for the old scenes with the data for the new scenes.
+
+## Inside Foundry
+- [ ] Delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
+
+## Outside of Foundry
+- [ ] Open the module.json file in the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel and update the version number (now 1.2).
+- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder and move it to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder.      
 
 C:\Users\User\AppData\Local\FoundryVTT\Data\modules
 
