@@ -6,7 +6,7 @@ The following tests must be performed prior to packaging a Foundry module for re
 ## Wall Controls
 Download and unzip the [Wall Controls](https://github.com/Kasandrah/antipodeanmoon/blob/main/am-1886-imperial-hotel-ph-wall-controls.zip) file. Use the included wall controls layouts as a reference when testing each map.
 - [ ] Player tokens must not be able to traverse through bidirectional walls from either side. Player tokens must only be able to pass through one-way walls from the open side and not from the closed side. Player tokens must not be able to take a diagonal step through wall corners from either side.
-- [ ] Player tokens must not be able to occupy a square with a diagonal wall running through it.
+- [ ] Player tokens must not be able to occupy a square with a diagonal wall running through it from either side.
 - [ ] Terrain walls must limit light, a player token's line of sight when inside the token's vision radius, and sound.
 - [ ] Invisible walls (e.g. windows) must allow light and line of sight to pass through but not player tokens.
 - [ ] Ethereal walls must allow player tokens to pass through but not light or line of sight.
