@@ -24,6 +24,8 @@ Download and unzip the [Wall Controls](https://github.com/Kasandrah/antipodeanmo
 ## Lighting
 Transition each map to darkness and check the lighting.
 
+- [ ] Each light must be placed correctly over a light source - wall sconce, ceiling chandelier, fireplace, exterior lamp, etc.
+
 Module Packaging
 
 Post-Release Testing
