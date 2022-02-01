@@ -58,7 +58,7 @@ Packaging a module requires the following steps.
 - [ ] Push to origin (GitHub cloud).
 
 ## Visual Studio Code
-- [ ] Update the module.json code.
+- [ ] Update the module.json code with the next [semantic version number](https://semver.org/).
 - [ ] Save, commit, and synchronise changes to GitHub (cloud).  
 
 # Post-Release Testing
