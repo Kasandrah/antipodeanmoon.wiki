@@ -28,6 +28,6 @@ Transition each map to darkness and check the lighting.
 - [ ] Each light must be placed correctly over a light source - wall sconce, ceiling chandelier, fireplace, exterior lamp, etc.
 - [ ] Lights must be obstructed by walls and closed doors but not by windows or open doors.
 
-Module Packaging
+# Module Packaging
 
-Post-Release Testing
+# Post-Release Testing
