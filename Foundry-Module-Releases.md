@@ -5,11 +5,13 @@ The following tests must be performed prior to packaging a Foundry module for re
 
 ## Wall Controls
 Explore the map using a player login and the [Wall Controls](https://github.com/Kasandrah/antipodeanmoon/blob/main/am-1886-imperial-hotel-ph-wall-controls.zip) layout.
-- [ ] Check the player token cannot traverse through bidirectional walls from either side. The player token should only be able to pass through one-way walls from the open side and not from the closed side.
-- [ ] Terrain walls must limit light, the player token's line of sight when inside the token's vision radius, and sound.
+- [ ] Player tokens must not traverse through bidirectional walls from either side. Player tokens should only be able to pass through one-way walls from the open side and not from the closed side.
+- [ ] Terrain walls must limit light, a player token's line of sight when inside the token's vision radius, and sound.
 - [ ] Invisible walls (e.g. windows) allow light and line of sight to pass through but not player tokens.
-- [ ] Ethereal walls allow the player token to pass through but not light or line of sight.
-- [ ] Open and close all the doors. Ensure the player token can fit through all open doors. All locked doors must remain closed and impassable and provide a door rattle sound when trying to open them.
+- [ ] Ethereal walls allow player tokens to pass through but not light or line of sight.
+- [ ] Open and close all the doors. Ensure the player token can fit through all open doors. Closed doors must block light, line of sight, and sound.
+- [ ] All locked doors must remain closed and impassable and provide a door rattle sound when trying to open them.
+- [ ] Secret doors must behave like walls unless revealed by the GM.
 
 ## Line of Sight
 - [ ] When inside, line of sight from the player token must pass through all unobstructed windows out to the vision radius of the token or the nearest outside line of sight obstruction.
