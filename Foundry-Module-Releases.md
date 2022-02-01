@@ -44,10 +44,12 @@ Packaging a module requires the following steps.
 ## In Foundry
 - [ ] Delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 
-## Outside of Foundry
-- [ ] Open up the module.json file from the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder in Notepad and update the version number (now 1.2).
-- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder and move the am-1886-imperial-hotel.zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder (replace the existing .zip file if any).
-- [ ] In GitHub Desktop, commit the updated am-1886-imperial-hotel.zip file to main and push to origin  
+## File Explorer
+- [ ] Open up the module.json file from the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder in Notepad, update the version number (now 1.2), and save the updated module.json file.
+- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder and move the new am-1886-imperial-hotel.zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder (replace the existing am-1886-imperial-hotel.zip file if any).
+
+## GitHub Desktop
+- [ ] Commit the updated am-1886-imperial-hotel.zip file to main and push to origin  
 
 C:\Users\User\AppData\Local\FoundryVTT\Data\modules
 
