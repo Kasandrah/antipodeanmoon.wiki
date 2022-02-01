@@ -34,7 +34,7 @@ Transition each map to darkness and check the lighting.
 
 Packaging a module requires the following steps.
 
-## In Foundry
+## Foundry
 - [ ] Go to Compendium Packs and create a new compendium named "Imperial Hotel 1886 Scenes". This will create an imperial-hotel-1886-scenes.db file in the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 - [ ] Click on the new compendium's name and open it, drag all of the scenes to be packaged into the compendium, then close the compendium.
 
@@ -43,7 +43,7 @@ Packaging a module requires the following steps.
 - [ ] Delete the old am-1886-imperial-hotel-scenes.db file.
 - [ ] Rename the imperial-hotel-1886-scenes.db file to am-1886-imperial-hotel-scenes.db. This replaces the data for the old scenes with the data for the new scenes.
 
-## In Foundry
+## Foundry
 - [ ] Delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 
 ## File Explorer
@@ -54,8 +54,12 @@ Packaging a module requires the following steps.
 - [ ] Move the new am-1886-imperial-hotel.zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder (replace the existing am-1886-imperial-hotel.zip file if any).
 
 ## GitHub Desktop
-- [ ] Commit the updated am-1886-imperial-hotel.zip file to main
-- [ ] Push to origin.  
+- [ ] Commit the updated am-1886-imperial-hotel.zip file to main.
+- [ ] Push to origin (GitHub cloud).
+
+## Visual Studio Code
+- [ ] Update the module.json code.
+- [ ] Save, commit, and synchronise changes to GitHub (cloud).  
 
 C:\Users\User\AppData\Local\FoundryVTT\Data\modules
 
