@@ -27,10 +27,19 @@ Download and unzip the [Wall Controls](https://github.com/Kasandrah/antipodeanmo
 
 ## Lighting
 Transition each map to darkness and check the lighting.
-
 - [ ] Each light must be placed correctly over a light source - wall sconce, ceiling chandelier, fireplace, exterior lamp, etc.
 - [ ] Lights must be obstructed by walls and closed doors but not by windows or open doors.
 
 # Module Packaging
+
+Packaging a module requires the following steps.
+
+## In Foundry
+- [ ] Go to Compendium Packs and create a new compendium named "Imperial Hotel 1886 Scenes". This will create the imperial-hotel-1886-scenes.db file in the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
+- [ ] Click on the new compendium's name and open it, drag all of the scenes to be packaged into the compendium, then close the compendium.
+- [ ] Outside of Foundry, copy the imperial-hotel-1886-scenes.db file into the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel\packs folder.
+- [ ] Inside of Foundry, delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder. 
+
+C:\Users\User\AppData\Local\FoundryVTT\Data\modules
 
 # Post-Release Testing
