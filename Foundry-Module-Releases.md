@@ -65,17 +65,18 @@ Packaging a module requires the following steps.
 Post-release testing is conducted in both local and cloud Foundry.
   
 ## Local Foundry
-- [ ] Delete all the updated scenes from the Scenes Directory.
+- [ ] Delete all the old scenes from the Scenes Directory.
 - [ ] Uninstall the AM 1886 Imperial Hotel module.
 - [ ] Reinstall the AM 1886 Imperial Hotel module using this manifest link - https://raw.githubusercontent.com/Kasandrah/antipodeanmoon/main/module.json.
+- [ ] Check the version number has been updated to the new version.
 - [ ] Check the Imperial Hotel 1886 Scenes compendium is listed under the Compendium Packs.
 - [ ] Import the compendium scenes into the Scenes Directory.
 - [ ] Test each of the scenes and ensure the new updates are present.
 
 ## Foundry on the Forge
+- [ ] Delete all the old scenes from the Scenes Directory.
 - [ ] Update the AM 1886 Imperial Hotel module.
 - [ ] Check the version number has been updated to the new version.
-- [ ] Delete all the updated scenes from the Scenes Directory.
 - [ ] Check the Imperial Hotel 1886 Scenes compendium is listed under the Compendium Packs.
 - [ ] Import the compendium scenes into the Scenes Directory.
 - [ ] Test each of the scenes and ensure the new updates are present.
