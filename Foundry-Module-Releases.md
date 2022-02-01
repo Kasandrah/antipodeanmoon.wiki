@@ -10,7 +10,10 @@ Explore the map using a player login and the [Wall Controls](https://github.com/
 
 ## Line of Sight
 - [ ] When inside, line of sight from the player token must pass through all unobstructed windows out to the vision radius of the token or the nearest outside line of sight obstruction.
-- [ ] When outside, line of sight must reach the vision radius, an obstruction, or the edge of the map - whichever is closest.   
+- [ ] When outside, line of sight must reach the vision radius, an obstruction, or the edge of the map - whichever is closest.
+
+## Roof Tiles
+- [ ] Roof tiles vanish when a player token is moved under them and reappear when the token is moved out from under the roof tile.
 
 Module Packaging
 
