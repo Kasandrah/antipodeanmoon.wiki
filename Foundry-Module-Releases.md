@@ -15,7 +15,7 @@ Download and unzip the [Wall Controls](https://github.com/Kasandrah/antipodeanmo
 - [ ] Secret doors must be invisible and behave like walls unless revealed by the GM.
 
 ## Line of Sight
-- [ ] When inside, line of sight from the player token must pass through all unobstructed windows out to the vision radius of the token or the nearest outside line of sight obstruction.
+- [ ] When inside, line of sight from the player token must pass through all unobstructed windows and open doors out to the vision radius of the token, an obstruction, or the edge of the map - whichever is closest.
 - [ ] When outside, line of sight must reach the vision radius, an obstruction, or the edge of the map - whichever is closest.
 
 ## Roof Tiles
@@ -25,6 +25,7 @@ Download and unzip the [Wall Controls](https://github.com/Kasandrah/antipodeanmo
 Transition each map to darkness and check the lighting.
 
 - [ ] Each light must be placed correctly over a light source - wall sconce, ceiling chandelier, fireplace, exterior lamp, etc.
+- [ ] Lights must be obstructed by walls and closed doors but not by windows or open doors.
 
 Module Packaging
 
