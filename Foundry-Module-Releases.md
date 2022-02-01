@@ -16,6 +16,7 @@ Download and unzip the [Wall Controls](https://github.com/Kasandrah/antipodeanmo
 
 ## Line of Sight
 - [ ] When inside, line of sight from the player token must pass through all unobstructed windows and open doors out to the vision radius of the token, an obstruction, or the edge of the map - whichever is closest.
+- [ ] When inside, line of sight must be obstructed by walls and closed doors. 
 - [ ] When outside, line of sight must reach the vision radius, an obstruction, or the edge of the map - whichever is closest.
 
 ## Roof Tiles
