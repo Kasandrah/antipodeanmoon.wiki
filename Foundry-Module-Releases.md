@@ -71,3 +71,11 @@ Post-release testing is conducted in both local and cloud Foundry.
 - [ ] Check the Imperial Hotel 1886 Scenes compendium is listed under the Compendium Packs.
 - [ ] Import the compendium scenes into the Scenes Directory.
 - [ ] Test each of the scenes and ensure the new updates are present.
+
+## Foundry on the Forge
+- [ ] Update the AM 1886 Imperial Hotel module.
+- [ ] Check the version number has been updated to the new version.
+- [ ] Delete all the updated scenes from the Scenes Directory.
+- [ ] Check the Imperial Hotel 1886 Scenes compendium is listed under the Compendium Packs.
+- [ ] Import the compendium scenes into the Scenes Directory.
+- [ ] Test each of the scenes and ensure the new updates are present.
