@@ -21,6 +21,9 @@ Download and unzip the [Wall Controls](https://github.com/Kasandrah/antipodeanmo
 ## Roof Tiles
 - [ ] Roof tiles must vanish when a player token is moved under them and reappear when the token is moved out from under the roof tile.
 
+## Lighting
+Transition each map to darkness and check the lighting.
+
 Module Packaging
 
 Post-Release Testing
