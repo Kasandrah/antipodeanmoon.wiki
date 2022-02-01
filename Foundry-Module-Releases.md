@@ -39,17 +39,23 @@ Packaging a module requires the following steps.
 - [ ] Click on the new compendium's name and open it, drag all of the scenes to be packaged into the compendium, then close the compendium.
 
 ## File Explorer
-- [ ] Copy the new imperial-hotel-1886-scenes.db file into the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel\packs folder, delete the old am-1886-imperial-hotel-scenes.db file, and rename the imperial-hotel-1886-scenes.db file to am-1886-imperial-hotel-scenes.db. This replaces the data for the old scenes with the data for the new scenes.
+- [ ] Copy the new imperial-hotel-1886-scenes.db file into the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel\packs folder.
+- [ ] Delete the old am-1886-imperial-hotel-scenes.db file.
+- [ ] Rename the imperial-hotel-1886-scenes.db file to am-1886-imperial-hotel-scenes.db. This replaces the data for the old scenes with the data for the new scenes.
 
 ## In Foundry
 - [ ] Delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 
 ## File Explorer
-- [ ] Open up the module.json file from the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder in Notepad, update the version number (now 1.2), and save the updated module.json file.
-- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder and move the new am-1886-imperial-hotel.zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder (replace the existing am-1886-imperial-hotel.zip file if any).
+- [ ] Open up the module.json file from the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder in Notepad.
+- [ ] Update the version number (now 1.2).
+- [ ] Save the updated module.json file.
+- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder.
+- [ ] Move the new am-1886-imperial-hotel.zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder (replace the existing am-1886-imperial-hotel.zip file if any).
 
 ## GitHub Desktop
-- [ ] Commit the updated am-1886-imperial-hotel.zip file to main and push to origin  
+- [ ] Commit the updated am-1886-imperial-hotel.zip file to main
+- [ ] Push to origin.  
 
 C:\Users\User\AppData\Local\FoundryVTT\Data\modules
 
