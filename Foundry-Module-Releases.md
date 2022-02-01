@@ -38,16 +38,16 @@ Packaging a module requires the following steps.
 - [ ] Go to Compendium Packs and create a new compendium named "Imperial Hotel 1886 Scenes". This will create an imperial-hotel-1886-scenes.db file in the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 - [ ] Click on the new compendium's name and open it, drag all of the scenes to be packaged into the compendium, then close the compendium.
 
-## Outside of Foundry
+## File Explorer
 - [ ] Copy the new imperial-hotel-1886-scenes.db file into the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel\packs folder, delete the old am-1886-imperial-hotel-scenes.db file, and rename the imperial-hotel-1886-scenes.db file to am-1886-imperial-hotel-scenes.db. This replaces the data for the old scenes with the data for the new scenes.
 
-## Inside Foundry
+## In Foundry
 - [ ] Delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
 
 ## Outside of Foundry
-- [ ] Open the module.json file in the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel and update the version number (now 1.2).
-- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder and move the .zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder.
-- [ ] In GitHub Desktop, commit the updated .zip file to main and push to origin  
+- [ ] Open up the module.json file from the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder in Notepad and update the version number (now 1.2).
+- [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder and move the am-1886-imperial-hotel.zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder (replace the existing .zip file if any).
+- [ ] In GitHub Desktop, commit the updated am-1886-imperial-hotel.zip file to main and push to origin  
 
 C:\Users\User\AppData\Local\FoundryVTT\Data\modules
 
