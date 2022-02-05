@@ -1,4 +1,4 @@
-This page describes the steps required to release a new or updated module to Foundry.
+This page describes the steps required to release a new or updated module to Foundry. These steps include key points from Foundry's [Content Packaging Guide](https://foundryvtt.com/article/packaging-guide/). 
 
 # Pre-Release Testing
 The following tests must be performed prior to packaging a Foundry module for release.
