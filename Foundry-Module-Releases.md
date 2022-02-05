@@ -1,4 +1,4 @@
-This page describes the steps required to release a new or updated module to Foundry. These steps include key points from Foundry's [Content Packaging Guide](https://foundryvtt.com/article/packaging-guide/). 
+This page describes the steps required to release a new or updated module to Foundry.
 
 # Pre-Release Testing
 The following tests must be performed prior to packaging a Foundry module for release.
@@ -32,7 +32,7 @@ Transition each map to darkness and check the lighting.
 
 # Module Packaging
 
-Packaging a module requires the following steps.
+Packaging a module requires the following steps. These steps include key points from Foundry's [Content Packaging Guide](https://foundryvtt.com/article/packaging-guide/). 
 
 ## Local Foundry
 - [ ] Go to Compendium Packs and create a new compendium named "Imperial Hotel 1886 Scenes". This will create an imperial-hotel-1886-scenes.db file in the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
