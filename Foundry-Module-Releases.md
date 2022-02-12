@@ -34,7 +34,7 @@ Transition each map to darkness and check the lighting.
 
 Packaging a module requires the following steps. These steps include key points from Foundry's [Content Creation Style Guide](https://foundryvtt.com/article/content-creation-guide/) and [Content Packaging Guide](https://foundryvtt.com/article/packaging-guide/).
 
-Creating content for Foundry VTT distribution should not be done with modules enabled UNLESS those modules are going to be dependencies for our content. This keeps the data structures of our content clean and ensures that the users installing it will have an identical experience to what we intend.
+Creating content for Foundry VTT distribution should not be done with any modules enabled except ours unless those modules are going to be dependencies for our content. This keeps the data structures of our content clean and ensures that the users installing it will have an identical experience to what we intend.
 
 When packaging scenes that don't use 3rd party modules, package in the Antipodean Moon - No Modules world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-no-modules. This world has our modules only installed and enabled.
 
@@ -53,11 +53,11 @@ For scenes that have dependencies on other 3rd party modules, use the Antipodean
 - [ ] Rename the imperial-hotel-1886-scenes.db file to am-1886-imperial-hotel-scenes.db. This replaces the data for the old scenes with the data for the new scenes.
 
 ## Local Foundry
-- [ ] Delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
+- [ ] Delete the new "Imperial Hotel 1886 Scenes" compendium - the one from the Scene (world) folder. This will delete the imperial-hotel-1886-scenes.db file from the \packs folder.
 
 ## File Explorer
 - [ ] Open up the module.json file from the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder in Notepad.
-- [ ] Update the version number (now 1.2).
+- [ ] Update the version number to the next [semantic version number](https://semver.org/).
 - [ ] Save the updated module.json file.
 - [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder.
 - [ ] Move the new am-1886-imperial-hotel.zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder (replace the existing am-1886-imperial-hotel.zip file if any).
