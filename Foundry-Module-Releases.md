@@ -36,7 +36,7 @@ Packaging a module requires the following steps. These steps include key points 
 
 Creating content for Foundry VTT distribution should not be done with modules enabled UNLESS those modules are going to be dependencies for our content. This keeps the data structures of our content clean and ensures that the users installing it will have an identical experience to what we intend.
 
-When packaging scenes that don't use 3rd party modules, package in the Antipodean Moon - No Modules world. This world has our modules only installed and enabled.
+When packaging scenes that don't use 3rd party modules, package in the Antipodean Moon - No Modules world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-no-modules. This world has our modules only installed and enabled.
 
 For scenes that have dependencies on other 3rd party modules, use the Antipodean Moon - Modules world. This world has the following modules installed and enabled:
 * [Better Roofs](https://foundryvtt.com/packages/betterroofs)
