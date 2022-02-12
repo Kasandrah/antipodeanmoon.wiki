@@ -32,7 +32,9 @@ Transition each map to darkness and check the lighting.
 
 # Module Packaging
 
-Packaging a module requires the following steps. These steps include key points from Foundry's [Content Packaging Guide](https://foundryvtt.com/article/packaging-guide/). 
+Packaging a module requires the following steps. These steps include key points from Foundry's [Content Packaging Guide](https://foundryvtt.com/article/packaging-guide/).
+
+When packaging scenes that don't use 3rd party modules, package in the Antipodean Moon - No Modules world. This world has our modules only installed and enabled. For scenes that have dependencies on other 3rd party modules, use the Antipodean Moon - Modules world.
 
 ## Local Foundry
 - [ ] Go to Compendium Packs and create a new scene compendium named "Imperial Hotel 1886 Scenes". This will create an imperial-hotel-1886-scenes.db file in the C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-test-world\packs folder.
