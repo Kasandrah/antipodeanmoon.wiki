@@ -38,7 +38,7 @@ Creating content for Foundry VTT distribution should not be done with any module
 
 When packaging scenes that don't use 3rd party modules, package in the Antipodean Moon - No Modules world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-no-modules. This world has our modules only installed and enabled.
 
-For scenes that have dependencies on other 3rd party modules, use the Antipodean Moon - Modules world. This world has the following modules installed and enabled:
+For scenes that have dependencies on the Levels module, use the Antipodean Moon - Levels world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-levels. This world has the following modules installed and enabled:
 * [Better Roofs](https://foundryvtt.com/packages/betterroofs)
 * [Levels](https://foundryvtt.com/packages/levels)
 * [Wall Height](https://foundryvtt.com/packages/wall-height).
