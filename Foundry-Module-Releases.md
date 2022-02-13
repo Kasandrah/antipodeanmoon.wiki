@@ -43,6 +43,10 @@ For scenes that have dependencies on other 3rd party modules, use the Antipodean
 * [Levels](https://foundryvtt.com/packages/levels)
 * [Wall Height](https://foundryvtt.com/packages/wall-height).
 
+There are two identical module.json files - one in the am-1886-imperial-hotel.zip file and one acting as the manifest file. These two module.json files must be identical in every line otherwise much grief ensues. Pay close attention to the version numbers. They must be the same in each module.json file.
+
+Foundry will not accept version numbers lower than what it already knows. Incremental version number increases only, no decreases.
+  
 ## Local Foundry
 - [ ] Go to Compendium Packs and create a new scene compendium named "Imperial Hotel 1886 Scenes". This will create an imperial-hotel-1886-scenes.db file in the \packs folder.
 - [ ] Click on the new compendium's name and open it, drag all of the scenes to be packaged into the compendium, then close the compendium.
