@@ -57,7 +57,7 @@ For scenes that have dependencies on other 3rd party modules, use the Antipodean
 
 ## File Explorer
 - [ ] Open up the module.json file from the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder in Notepad.
-- [ ] Update the version number to the next [semantic version number](https://semver.org/).
+- [ ] Update the version number to the next highest [semantic version number](https://semver.org/).
 - [ ] Save the updated module.json file.
 - [ ] Zip up the C:\Users\User\AppData\Local\FoundryVTT\Data\modules\am-1886-imperial-hotel folder.
 - [ ] Move the new am-1886-imperial-hotel.zip file to the C:\Users\User\OneDrive\Documents\GitHub\antipodeanmoon folder (replace the existing am-1886-imperial-hotel.zip file if any).
@@ -67,7 +67,7 @@ For scenes that have dependencies on other 3rd party modules, use the Antipodean
 - [ ] Push to origin (GitHub cloud).
 
 ## Visual Studio Code
-- [ ] Update the module.json code with the next [semantic version number](https://semver.org/).
+- [ ] Update the module.json code with the next highest [semantic version number](https://semver.org/).
 - [ ] Save, commit, and synchronise changes to GitHub (cloud).  
 
 # Post-Release Testing
