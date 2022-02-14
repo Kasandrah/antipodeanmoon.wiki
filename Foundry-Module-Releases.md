@@ -34,6 +34,7 @@ Transition each map to darkness and check the lighting.
 
 Packaging a module requires the following steps. These steps include key points from Foundry's [Content Creation Style Guide](https://foundryvtt.com/article/content-creation-guide/) and [Content Packaging Guide](https://foundryvtt.com/article/packaging-guide/).
 
+## Clean Worlds
 Creating content for Foundry VTT distribution should not be done with any modules enabled except ours unless those modules are going to be dependencies for our content. This keeps the data structures of our content clean and ensures that the users installing it will have an identical experience to what we intend.
 
 When packaging scenes that don't use 3rd party modules, package in the Antipodean Moon - No Modules world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-no-modules. This world has our modules only installed and enabled.
@@ -43,10 +44,9 @@ For scenes that have dependencies on the Levels module, use the Antipodean Moon 
 * [Levels](https://foundryvtt.com/packages/levels)
 * [Wall Height](https://foundryvtt.com/packages/wall-height).
 
+## module.json Files
 There are two identical module.json files - one in the am-1886-imperial-hotel.zip file and one acting as the manifest file. These two module.json files must be identical in every line otherwise much grief ensues. Pay close attention to the version numbers. They must be the same in each module.json file.
 
-Foundry will not accept version numbers lower than what it already knows. Incremental version number increases only, no decreases.
-  
 ## Local Foundry
 - [ ] Go to Compendium Packs and create a new scene compendium named "Imperial Hotel 1886 Scenes". This will create an imperial-hotel-1886-scenes.db file in the \packs folder.
 - [ ] Click on the new compendium's name and open it, drag all of the scenes to be packaged into the compendium, then close the compendium.
