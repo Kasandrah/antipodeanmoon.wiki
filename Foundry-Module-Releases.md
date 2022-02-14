@@ -21,6 +21,7 @@ Download and unzip the [Wall Controls](https://github.com/Kasandrah/antipodeanmo
 - [ ] When inside, line of sight from the player token must pass through all unobstructed windows and open doors out to the vision radius of the token, an obstruction, or the edge of the map - whichever is closest.
 - [ ] When inside, line of sight must be obstructed by walls and closed doors. 
 - [ ] When outside, line of sight must reach the vision radius, an obstruction, or the edge of the map - whichever is closest.
+- [ ] On maps using the Levels module, players must be able to see other tokens in their line of sight, not obstructed by walls, floors, roofs, or terrain, but on different levels.
 
 ## Roof Tiles
 - [ ] Roof tiles must vanish when a player token is moved under them and reappear when the token is moved out from under the roof tile.
