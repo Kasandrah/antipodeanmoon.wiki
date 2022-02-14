@@ -1,1 +1,3 @@
-Hello and welcome to our GitHub wiki. Here you will find information about our development projects, repositories, forks, issues raised, and workflow standards.
+Hello and welcome to our GitHub wiki.
+
+We use GitHub to host and deploy our [Foundry VTT](https://foundryvtt.com/) modules. We track issues using 
