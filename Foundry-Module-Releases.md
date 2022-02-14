@@ -37,9 +37,9 @@ Packaging a module requires the following steps. These steps include key points 
 ## Clean Worlds
 Creating content for Foundry VTT distribution should not be done with any modules enabled except ours unless those modules are going to be dependencies for our content. This keeps the data structures of our content clean and ensures that the users installing it will have an identical experience to what we intend.
 
-When packaging scenes that don't use 3rd party modules, package in the Antipodean Moon - No Modules world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-no-modules. This world has our modules only installed and enabled.
+When packaging scenes that don't use 3rd party modules, package in the Antipodean Moon - No Modules world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-no-modules. This world has only our modules enabled.
 
-For scenes that have dependencies on the Levels module, use the Antipodean Moon - Levels world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-levels. This world has the following modules installed and enabled:
+For scenes that have dependencies on the Levels module, use the Antipodean Moon - Levels world here - C:\Users\User\AppData\Local\FoundryVTT\Data\worlds\antipodean-moon-levels. This world has only our modules and the following 3rd-party modules enabled:
 * [Better Roofs](https://foundryvtt.com/packages/betterroofs)
 * [Levels](https://foundryvtt.com/packages/levels)
 * [Wall Height](https://foundryvtt.com/packages/wall-height).
